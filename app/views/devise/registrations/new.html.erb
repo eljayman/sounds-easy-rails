@@ -1,0 +1,40 @@
+<div class="max-w-md mx-auto px-4 py-16">
+  <h1 class="text-3xl font-bold text-purple-400 mb-8 text-center">Create Account</h1>
+
+  <%= form_for(resource, as: resource_name, url: registration_path(resource_name)) do |f| %>
+    <%= render "devise/shared/error_messages", resource: resource %>
+
+    <div class="space-y-4">
+      <div>
+        <%= f.label :username, class: "block text-sm font-medium text-gray-300 mb-1" %>
+        <%= f.text_field :username, autofocus: true,
+              class: "w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-2.5 text-white placeholder-gray-400 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500" %>
+      </div>
+
+      <div>
+        <%= f.label :email, class: "block text-sm font-medium text-gray-300 mb-1" %>
+        <%= f.email_field :email,
+              class: "w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-2.5 text-white placeholder-gray-400 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500" %>
+      </div>
+
+      <div>
+        <%= f.label :password, class: "block text-sm font-medium text-gray-300 mb-1" %>
+        <%= f.password_field :password,
+              class: "w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-2.5 text-white placeholder-gray-400 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500" %>
+      </div>
+
+      <div>
+        <%= f.label :password_confirmation, class: "block text-sm font-medium text-gray-300 mb-1" %>
+        <%= f.password_field :password_confirmation,
+              class: "w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-2.5 text-white placeholder-gray-400 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500" %>
+      </div>
+
+      <%= f.submit "Create Account",
+            class: "w-full bg-purple-600 hover:bg-purple-500 text-white font-semibold py-3 rounded-lg transition cursor-pointer mt-2" %>
+    </div>
+  <% end %>
+
+  <p class="text-center text-gray-400 mt-6 text-sm">
+    Already have an account? <%= link_to "Log in", new_user_session_path, class: "text-purple-400 hover:text-purple-300" %>
+  </p>
+</div>

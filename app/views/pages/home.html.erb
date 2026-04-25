@@ -1,0 +1,17 @@
+<div class="max-w-4xl mx-auto px-4 py-20 text-center">
+  <h1 class="text-5xl font-bold text-purple-400 mb-6">Welcome to Sounds Easy</h1>
+  <p class="text-xl text-gray-300 mb-10">
+    Discover and play hundreds of sound effects. Create your own personal soundboard with your favorites.
+  </p>
+  <div class="flex justify-center gap-6">
+    <%= link_to "Browse Library", sounds_path,
+          class: "bg-purple-600 hover:bg-purple-500 text-white px-8 py-4 rounded-xl text-lg font-semibold transition" %>
+    <% unless user_signed_in? %>
+      <%= link_to "Create Account", new_user_registration_path,
+            class: "bg-gray-700 hover:bg-gray-600 text-white px-8 py-4 rounded-xl text-lg font-semibold transition" %>
+    <% else %>
+      <%= link_to "My Soundboard", soundboard_path,
+            class: "bg-gray-700 hover:bg-gray-600 text-white px-8 py-4 rounded-xl text-lg font-semibold transition" %>
+    <% end %>
+  </div>
+</div>

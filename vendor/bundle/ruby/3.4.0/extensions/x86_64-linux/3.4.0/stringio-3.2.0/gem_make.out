@@ -1,0 +1,19 @@
+current directory: /home/lcj/Work/sounds-easy-rails/vendor/bundle/ruby/3.4.0/gems/stringio-3.2.0/ext/stringio
+/usr/bin/ruby extconf.rb
+checking for rb_io_mode_t in ruby/io.h... no
+creating Makefile
+
+current directory: /home/lcj/Work/sounds-easy-rails/vendor/bundle/ruby/3.4.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260424-15258-o9zcsk sitelibdir\=./.gem.20260424-15258-o9zcsk clean
+
+current directory: /home/lcj/Work/sounds-easy-rails/vendor/bundle/ruby/3.4.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260424-15258-o9zcsk sitelibdir\=./.gem.20260424-15258-o9zcsk
+compiling stringio.c
+linking shared-object stringio.so
+
+current directory: /home/lcj/Work/sounds-easy-rails/vendor/bundle/ruby/3.4.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260424-15258-o9zcsk sitelibdir\=./.gem.20260424-15258-o9zcsk install
+/usr/bin/install -c -m 0755 stringio.so ./.gem.20260424-15258-o9zcsk
+
+current directory: /home/lcj/Work/sounds-easy-rails/vendor/bundle/ruby/3.4.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260424-15258-o9zcsk sitelibdir\=./.gem.20260424-15258-o9zcsk clean

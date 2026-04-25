@@ -1,0 +1,12 @@
+<div class="max-w-7xl mx-auto px-4 py-10">
+  <div class="flex items-center justify-between mb-8">
+    <h1 class="text-3xl font-bold text-purple-400">Sound Library</h1>
+    <p class="text-gray-400 text-sm"><%= @sounds.count %> sounds</p>
+  </div>
+
+  <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4">
+    <% @sounds.each do |sound| %>
+      <%= render "sounds/sound_card", sound: sound, show_add: true, user_sound_ids: @user_sound_ids %>
+    <% end %>
+  </div>
+</div>

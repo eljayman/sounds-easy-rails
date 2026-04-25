@@ -1,0 +1,19 @@
+current directory: /home/lcj/Work/sounds-easy-rails/vendor/bundle/ruby/3.4.0/gems/debug-1.11.1/ext/debug
+/usr/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/lcj/Work/sounds-easy-rails/vendor/bundle/ruby/3.4.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260424-15258-jbneby sitelibdir\=./.gem.20260424-15258-jbneby clean
+
+current directory: /home/lcj/Work/sounds-easy-rails/vendor/bundle/ruby/3.4.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260424-15258-jbneby sitelibdir\=./.gem.20260424-15258-jbneby
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: /home/lcj/Work/sounds-easy-rails/vendor/bundle/ruby/3.4.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260424-15258-jbneby sitelibdir\=./.gem.20260424-15258-jbneby install
+/usr/bin/install -c -m 0755 debug.so ./.gem.20260424-15258-jbneby/debug
+
+current directory: /home/lcj/Work/sounds-easy-rails/vendor/bundle/ruby/3.4.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260424-15258-jbneby sitelibdir\=./.gem.20260424-15258-jbneby clean
